@@ -6,9 +6,12 @@ You send a party of adventures through a gate to a (usually)randomly generated d
 
 Characters have perma-death, but you can recruit and train new ones as your budget allows.
 
-Facilities you manage with your budget and characters include\n 
+Facilities you manage with your budget and characters include 
+
 R&D - bring back devices and research them for commercial or military advances
+
 Training facility - Increase experience of characters training under assigned personal 
+
 Cultural research - discover new worlds, languages, increase diplomatic relations with encountered worlds
 Recruitment - Increase the base quality and variation of characters your new recruits
 Security - Defend against both random and player caused negative effects 
