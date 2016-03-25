@@ -8,14 +8,12 @@ Characters have perma-death, but you can recruit and train new ones as your budg
 
 Facilities you manage with your budget and characters include 
 
-R&D - bring back devices and research them for commercial or military advances
-
-Training facility - Increase experience of characters training under assigned personal 
-
-Cultural research - discover new worlds, languages, increase diplomatic relations with encountered worlds
-Recruitment - Increase the base quality and variation of characters your new recruits
-Security - Defend against both random and player caused negative effects 
-Medical - Patch up your party members so they can continue on new missions sooner 
-Recreation - Basically a luck element, characters will do what they want (will be dictated by a portion of the modular AI, and a stat which will be invisible to the players) might result in random advancements or missions, or they might just discover a complete lack of fish in their pond.
+* R&D- bring back devices and research them for commercial or military advances
+* Training facility - Increase experience of characters training under assigned personal 
+* Cultural research - discover new worlds, languages, increase diplomatic relations with encountered worlds
+* Recruitment - Increase the base quality and variation of characters your new recruits
+* Security - Defend against both random and player caused negative effects 
+* Medical - Patch up your party members so they can continue on new missions sooner 
+* Recreation - Basically a luck element, characters will do what they want (will be dictated by a portion of the modular AI, and a stat which will be invisible to the players) might result in random advancements or missions, or they might just discover a complete lack of fish in their pond.
 
 Game should appear mercilessly hard initially, it is intended for players to be forced to perform a gradual build up routinely losing characters which they have invested considerable time into training and leveling up.  
